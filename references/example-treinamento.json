@@ -1,0 +1,182 @@
+{
+  "brand": { "name": "MOVIMENTO.AI", "tagline": "Inteligência Artificial Aplicada aos Negócios" },
+  "meta": {
+    "tag": "PROPOSTA COMERCIAL",
+    "title": "Programa de Treinamento",
+    "subtitle": "IA com Microsoft 365 para PMO/VMO",
+    "meta_line": "Imersão Executiva  ·  1 Sessão  ·  4 Horas  ·  Presencial"
+  },
+  "recipient": { "label": "DESTINATÁRIO", "name": "Empresa Exemplo", "detail": "Gestão de Projetos & Portfólio · Presencial" },
+  "date": { "label": "DATA", "value": "Maio de 2025", "validity": "Válida por 30 dias" },
+  "byline": "Seu Nome · Cargo, Sua Empresa",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "1. Contexto e Objetivo",
+      "paragraphs": [
+        "A Empresa Exemplo, atua em ambiente de alta complexidade de portfólio — múltiplos projetos simultâneos, equipes distribuídas e demandas crescentes por visibilidade executiva. A Microsoft 365, plataforma homologada pela parceiro, oferece um ecossistema completo de IA que permanece subaproveitado na maioria das áreas de PMO e VMO.",
+        "Esta Imersão Executiva de 4 horas foi desenhada para entregar o máximo de impacto prático em uma única sessão presencial: do Copilot ao Power BI, do Planner ao Power Automate — com foco em aplicação real no dia seguinte ao treinamento."
+      ],
+      "bold_lead": "Ao final da sessão, os participantes serão capazes de:",
+      "bullets": [
+        "Usar o Microsoft Copilot para gerar atas, relatórios e apresentações em minutos",
+        "Estruturar portfólios no Planner Premium com rastreamento inteligente de riscos",
+        "Construir um dashboard executivo no Power BI com KPIs de PMO/VMO",
+        "Mapear e iniciar a automação de pelo menos um processo crítico com Power Automate"
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "2. Público-Alvo e Pré-requisitos",
+      "style": "label_value",
+      "rows": [
+        { "label": "Perfil principal", "value": "Gerentes de Projeto, Analistas de PMO, Líderes de VMO e Coordenadores de Portfólio" },
+        { "label": "Tamanho da turma", "value": "Até 25 participantes (ideal: 15–20 para máximo aproveitamento prático)" },
+        { "label": "Pré-requisitos", "value": "Familiaridade básica com Teams, Outlook e SharePoint. Conta M365 ativa." },
+        { "label": "Modalidade", "value": "Presencial nas instalações da Empresa Exemplo" },
+        { "label": "Material", "value": "Kit completo por participante: slides, templates, guias de prompts e o livro Diário da IA" }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "3. Estrutura do Programa — Imersão de 4 Horas",
+      "intro": "A sessão é dividida em 4 módulos de 60 minutos cada, com progressão deliberadamente cumulativa. O formato é presencial, com 70% do tempo dedicado a exercícios práticos com dados reais ou simulados da Empresa Exemplo.",
+      "style": "header",
+      "columns": [
+        { "header": "Módulo", "width": 1 },
+        { "header": "Conteúdo", "width": 5 },
+        { "header": "Tempo", "width": 1 },
+        { "header": "Nível", "width": 1 }
+      ],
+      "rows": [
+        { "cells": [
+          { "text": "M1", "bold": true, "color": "1F9D55" },
+          { "text": "Copilot no PMO — Do Caos à Clareza. Copilot no Teams, Outlook, Word e PowerPoint. Geração de atas, relatórios de status e apresentações executivas com IA." },
+          { "text": "60 min", "align": "center" },
+          { "text": "Iniciante", "align": "center" }
+        ]},
+        { "cells": [
+          { "text": "M2", "bold": true, "color": "1F9D55", "fill": "E9F7EE" },
+          { "text": "Planner & Lists com IA — Gestão de Portfólio. Estrutura de EAP com IA, rastreamento de riscos e issues, e criação de um agente básico de PMO no Copilot Studio.", "fill": "E9F7EE" },
+          { "text": "60 min", "align": "center", "fill": "E9F7EE" },
+          { "text": "Intermediário", "align": "center", "fill": "E9F7EE" }
+        ]},
+        { "cells": [
+          { "text": "M3", "bold": true, "color": "1F9D55" },
+          { "text": "Power BI para Executivos — Dashboards em Tempo Real. KPIs de PMO/VMO (SPI, CPI, RAG), Copilot no Power BI para insights automáticos, e relatório executivo semanal automatizado." },
+          { "text": "60 min", "align": "center" },
+          { "text": "Intermediário", "align": "center" }
+        ]},
+        { "cells": [
+          { "text": "M4", "bold": true, "color": "1F9D55", "fill": "E9F7EE" },
+          { "text": "Automação & Quick Wins — Cada Participante com Seu Plano. Power Automate para ciclo de status report, governança básica de IA, e plano de ação individual para automatizar 1 processo em 2 semanas.", "fill": "E9F7EE" },
+          { "text": "60 min", "align": "center", "fill": "E9F7EE" },
+          { "text": "Avançado", "align": "center", "fill": "E9F7EE" }
+        ]}
+      ],
+      "note": {
+        "label": "Exercício final (Módulo 4) —",
+        "text": "cada participante documenta seu 'Quick Win de IA' — um processo do seu dia a dia que será automatizado nas próximas 2 semanas, com plano de ação registrado e suporte garantido."
+      }
+    },
+    {
+      "type": "table",
+      "heading": "4. Cronograma Sugerido",
+      "intro": "A imersão é realizada em uma única data, preferencialmente em meio período (manhã ou tarde). Sugerimos o seguinte bloco (o intervalo é opcional e pode ser suprimido para encerramento mais cedo):",
+      "style": "header",
+      "columns": [
+        { "header": "Horário", "width": 2 },
+        { "header": "Módulo", "width": 5 },
+        { "header": "Duração", "width": 1 }
+      ],
+      "rows": [
+        { "cells": ["08h00 – 09h00", "M1 — Copilot no PMO: Do Caos à Clareza", { "text": "60 min", "align": "center" }] },
+        { "cells": ["09h00 – 10h00", "M2 — Planner & Lists com IA: Gestão de Portfólio", { "text": "60 min", "align": "center" }] },
+        { "cells": [
+          { "text": "10h00 – 10h15", "italics": true, "color": "666666" },
+          { "text": "Intervalo (opcional)", "italics": true, "color": "666666" },
+          { "text": "15 min", "align": "center", "italics": true, "color": "666666" }
+        ]},
+        { "cells": ["10h15 – 11h15", "M3 — Power BI para Executivos: Dashboards em Tempo Real", { "text": "60 min", "align": "center" }] },
+        { "cells": ["11h15 – 12h15", "M4 — Automação & Quick Wins: Cada Participante com Seu Plano", { "text": "60 min", "align": "center" }] }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "5. Investimento",
+      "style": "header",
+      "columns": [
+        { "header": "Item", "width": 3 },
+        { "header": "Detalhe", "width": 5 },
+        { "header": "Valor (R$)", "width": 2 }
+      ],
+      "rows": [
+        { "cells": [
+          { "text": "Sessão de treinamento", "fill": "F2F2F0" },
+          { "text": "1 sessão de 4h · 4 módulos de 60 min · Presencial", "fill": "F2F2F0" },
+          { "text": "R$ [valor]", "align": "center", "fill": "F2F2F0", "bold": true }
+        ]},
+        { "cells": [
+          "Livro Diário da IA",
+          "1 exemplar físico por participante · até 25 participantes · R$ [valor]/un.",
+          { "text": "R$ [valor]", "align": "center", "bold": true }
+        ]},
+        { "cells": [
+          { "text": "Preparação & materiais digitais", "fill": "F2F2F0" },
+          { "text": "Slides, exercícios, templates, guias de prompts e portal de acompanhamento", "fill": "F2F2F0" },
+          { "text": "Incluso", "align": "center", "italics": true, "color": "666666", "fill": "F2F2F0" }
+        ]},
+        { "cells": [
+          "Deslocamentos & hospedagem",
+          "Viagens e traslados para a sessão presencial",
+          { "text": "Incluso", "align": "center", "italics": true, "color": "666666" }
+        ]},
+        { "cells": [
+          { "text": "Suporte pós-treinamento", "fill": "F2F2F0" },
+          { "text": "15 dias de suporte por e-mail/WhatsApp aos participantes", "fill": "F2F2F0" },
+          { "text": "Incluso", "align": "center", "italics": true, "color": "666666", "fill": "F2F2F0" }
+        ]}
+      ],
+      "totalRow": {
+        "cells": [
+          { "text": "INVESTIMENTO TOTAL · 1 sessão × 4h (R$ [valor]/h) + Livros (25 × R$ [valor])" },
+          { "text": "" },
+          { "text": "R$ [valor]", "align": "center" }
+        ]
+      },
+      "note": {
+        "label": "Condições de pagamento —",
+        "text": "valor comercial negociado: R$ [valor] (inclui todos os itens acima). 100% na assinatura do contrato; outras condições negociáveis conforme política da Empresa Exemplo."
+      }
+    },
+    {
+      "type": "table",
+      "heading": "6. Por que a Movimento.ai?",
+      "style": "value_props",
+      "rows": [
+        { "label": "Stack Microsoft Pura", "value": "Zero custo adicional de licença — tudo dentro do M365 já contratado pela parceiro" },
+        { "label": "Visão de PMO/VMO", "value": "Instrutor ex-CTO com experiência real em gestão de grandes portfólios corporativos" },
+        { "label": "Hands-on desde o Minuto 1", "value": "70% do tempo em exercícios práticos — sem slides teóricos intermináveis" },
+        { "label": "Templates prontos para uso", "value": "A Empresa Exemplo sai da sala com artefatos de IA prontos, não apenas conhecimento" },
+        { "label": "Livro Diário da IA", "value": "Guia de literacia em IA para cada participante seguir evoluindo após o treinamento" },
+        { "label": "Governança incluída", "value": "Alinhamento às políticas LGPD e compliance corporativo desde o Módulo 4" }
+      ]
+    },
+    {
+      "type": "numbered_list",
+      "heading": "7. Próximos Passos",
+      "items": [
+        "Alinhamento de expectativas e validação do conteúdo dos 4 módulos com a Empresa Exemplo",
+        "Definição da data e confirmação do espaço presencial nas instalações da Empresa Exemplo",
+        "Levantamento de dados reais para exercícios práticos (opcional, melhora muito o aproveitamento)",
+        "Assinatura de contrato e pagamento",
+        "Realização da Imersão Executiva — IA com Microsoft 365 para PMO/VMO"
+      ]
+    }
+  ],
+  "footer": {
+    "name": "Seu Nome",
+    "role_line": "Cargo · Sua Empresa",
+    "contact_line": "contato@suaempresa.com · Cidade, UF"
+  }
+}

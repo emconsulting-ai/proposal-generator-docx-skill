@@ -1,0 +1,170 @@
+{
+  "brand": { "name": "MOVIMENTO.AI", "tagline": "Inteligência Artificial Aplicada aos Negócios" },
+  "meta": {
+    "tag": "PROPOSTA COMERCIAL",
+    "title": "Implementação de Agentes de IA",
+    "subtitle": "3 Agentes Proprietários — Vendas, Conteúdo e CRM",
+    "meta_line": "Desenvolvimento sob Medida  ·  3 Agentes de IA  ·  Prazo estimado: 2 meses"
+  },
+  "recipient": { "label": "DESTINATÁRIO", "name": "Cliente Exemplo", "detail": "contato@cliente-exemplo.com.br" },
+  "date": { "label": "DATA", "value": "Julho de 2026", "validity": "Válida por 15 dias" },
+  "byline": "Seu Nome · Cargo, Sua Empresa",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "1. Contexto e Objetivo",
+      "paragraphs": [
+        "Cliente Exemplo atua com cursos e formações, sustentando uma operação com alto volume de alunos, conteúdo recorrente para redes sociais e vendas via lançamentos. Hoje o atendimento é feito via a plataforma de chat atual, com transbordo de dúvidas resolvido manualmente; a produção de conteúdo depende de esforço manual de ideação e copy; e o acompanhamento da base de alunos e das vendas (plataforma de vendas) é feito de forma operacional, sem apoio de automação.",
+        "Esta proposta apresenta o desenvolvimento de uma solução proprietária composta por 3 agentes de IA, entregues de forma sequencial conforme ordem de prioridade definida em conjunto com Cliente Exemplo."
+      ],
+      "bold_lead": "Ao final do projeto, a operação de Cliente Exemplo contará com:",
+      "bullets": [
+        "Um agente de atendimento absorvendo o transbordo de dúvidas de suporte e pós-venda",
+        "Um agente de apoio à criação de conteúdo e copy para redes sociais",
+        "Um agente de CRM e relatórios com visibilidade sobre a base de alunos e vendas da plataforma de vendas"
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "2. Escopo da Solução — 3 Agentes de IA",
+      "intro": "A solução é composta por três agentes independentes, integrados entre si e desenvolvidos sob medida para a operação de Cliente Exemplo:",
+      "style": "header",
+      "columns": [
+        { "header": "Agente", "width": 2 },
+        { "header": "Funcionalidades", "width": 5 },
+        { "header": "Prioridade", "width": 2 }
+      ],
+      "rows": [
+        {
+          "cells": [
+            { "text": "A1 — Vendas, Atendimento e Suporte", "bold": true, "fill": "E9F7EE" },
+            { "text": "Atendimento de suporte aos alunos; acompanhamento do pós-venda; apoio em vendas e conversão; otimização com base nas dúvidas recorrentes. Complementa o a plataforma de chat atual, absorvendo o transbordo de dúvidas.", "fill": "E9F7EE" },
+            { "text": "Prioridade 1 (mais urgente)", "fill": "E9F7EE", "bold": true, "color": "1F9D55" }
+          ]
+        },
+        {
+          "cells": [
+            { "text": "A2 — Redes Sociais e Conteúdo", "bold": true },
+            { "text": "Produção de conteúdo; direcionamento de temas e ideias; apoio na criação de copy para carrosséis e vídeos; organização da comunicação; sugestões com base no desempenho. Skill treinada com os dados do Instagram de Cliente Exemplo, operada via Claude." },
+            { "text": "Prioridade 2", "bold": true, "color": "1F9D55" }
+          ]
+        },
+        {
+          "cells": [
+            { "text": "A3 — CRM e Relatórios", "bold": true, "fill": "E9F7EE" },
+            { "text": "Manutenção da base de alunos ativos/inativos; apoio na organização do CRM; consulta a relatórios de vendas da plataforma de vendas; suporte administrativo. Claude integrado via MCP ativado com a plataforma de vendas.", "fill": "E9F7EE" },
+            { "text": "Prioridade 3", "fill": "E9F7EE", "bold": true, "color": "1F9D55" }
+          ]
+        }
+      ],
+      "note": {
+        "label": "Nota —",
+        "text": "ponto a alinhar no kickoff: escopo exato de atuação do Agente 1 no pós-venda (integral ou parcial), especialmente em períodos de lançamento."
+      }
+    },
+    {
+      "type": "table",
+      "heading": "3. Prazo de Execução",
+      "intro": "Tempo médio estimado para conclusão do projeto completo, com entregas sequenciais respeitando a ordem de prioridade:",
+      "style": "label_value",
+      "rows": [
+        { "label": "Duração total estimada", "value": "2 meses" },
+        { "label": "Formato de entrega", "value": "Sequencial — Agente 1 → Agente 2 → Agente 3" }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "4. Investimento",
+      "intro": "Valor total do projeto: R$ [valor], parcelado em 3 vezes, vinculadas à entrega de cada agente:",
+      "style": "header",
+      "columns": [
+        { "header": "Item", "width": 4 },
+        { "header": "Detalhe", "width": 4 },
+        { "header": "Valor (R$)", "width": 2 }
+      ],
+      "rows": [
+        { "cells": [
+          { "text": "1ª parcela — Agente 1 (Vendas, Atendimento e Suporte)", "fill": "F2F2F0" },
+          { "text": "60% do valor total · faturado na entrega/ativação", "fill": "F2F2F0" },
+          { "text": "R$ [valor]", "align": "center", "fill": "F2F2F0", "bold": true }
+        ]},
+        { "cells": [
+          { "text": "2ª parcela — Agente 2 (Redes Sociais e Conteúdo)" },
+          { "text": "15% do valor total · faturado na entrega/ativação" },
+          { "text": "R$ [valor]", "align": "center", "bold": true }
+        ]},
+        { "cells": [
+          { "text": "3ª parcela — Agente 3 (CRM e Relatórios)", "fill": "F2F2F0" },
+          { "text": "25% do valor total · faturado na entrega/ativação", "fill": "F2F2F0" },
+          { "text": "R$ [valor]", "align": "center", "fill": "F2F2F0", "bold": true }
+        ]},
+        { "cells": [
+          { "text": "Bônus — Treinamentos de IA" },
+          { "text": "2 sessões de 1h (Claude, Skywork e ferramentas de role-play)" },
+          { "text": "Incluso", "align": "center", "italics": true, "color": "666666" }
+        ]},
+        { "cells": [
+          { "text": "Bônus — Livro Diário da IA", "fill": "F2F2F0" },
+          { "text": "1 cópia física/digital", "fill": "F2F2F0" },
+          { "text": "Incluso", "align": "center", "italics": true, "color": "666666", "fill": "F2F2F0" }
+        ]}
+      ],
+      "totalRow": {
+        "cells": [
+          { "text": "INVESTIMENTO TOTAL · Parcelado em 3x conforme entregas" },
+          { "text": "" },
+          { "text": "R$ [valor]", "align": "center" }
+        ]
+      },
+      "note": {
+        "label": "Pagamento —",
+        "text": "parcelamento em até 3x, vinculado à entrega de cada agente. Pagamento à vista mediante condições a alinhar."
+      }
+    },
+    {
+      "type": "table",
+      "heading": "5. Sustentação Mensal Pós-Implantação",
+      "intro": "Após a conclusão da implementação dos 3 agentes, passa a vigorar uma mensalidade que cobre sustentação, licenciamento e evolução:",
+      "style": "label_value",
+      "rows": [
+        { "label": "Mensalidade", "value": "R$ [valor]/mês" },
+        { "label": "Cobertura", "value": "Sustentação e monitoramento da plataforma; licenciamento das ferramentas envolvidas" },
+        { "label": "Horas de evolução incluídas", "value": "Até 8 horas/mês (excedente orçado à parte, conforme escopo solicitado)" },
+        { "label": "Início da cobrança", "value": "Após a conclusão da implementação dos 3 agentes" }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "6. Propriedade da Solução",
+      "intro": "A solução será proprietária da Movimento.ai, composta pelos 3 agentes integrados e desenvolvidos sob medida para a operação de Cliente Exemplo.",
+      "label": "Propriedade —",
+      "text": "após o encerramento do contrato, o código-fonte dos agentes pode ser fornecido ao cliente, mediante solicitação."
+    },
+    {
+      "type": "table",
+      "heading": "7. Por que a Movimento.ai?",
+      "style": "value_props",
+      "rows": [
+        { "label": "Solução Proprietária", "value": "Os 3 agentes são desenvolvidos sob medida para a operação de Cliente Exemplo, com código-fonte disponibilizado ao final do contrato" },
+        { "label": "Stack Claude Nativo", "value": "Agentes construídos sobre Claude, com skills e integrações (MCP) especializadas para cada frente" },
+        { "label": "Hands-on desde o Agente 1", "value": "Prioridade no agente de maior impacto imediato — atendimento e vendas" },
+        { "label": "Livro Diário da IA", "value": "Guia de literacia em IA incluso como bônus para apoiar a evolução contínua" },
+        { "label": "Sustentação Contínua", "value": "Mensalidade após a entrega garante evolução, licenciamento e suporte" }
+      ]
+    },
+    {
+      "type": "numbered_list",
+      "heading": "8. Próximos Passos",
+      "items": [
+        "Validação e assinatura da proposta",
+        "Kickoff e alinhamento fino do escopo do Agente 1",
+        "Início do desenvolvimento (Agente 1 → Agente 2 → Agente 3)"
+      ]
+    }
+  ],
+  "footer": {
+    "name": "Seu Nome",
+    "role_line": "Cargo · Sua Empresa",
+    "contact_line": "contato@suaempresa.com · Cidade, UF"
+  }
+}
